@@ -5,10 +5,7 @@ Writes the single-sentence entry to /output/entry.txt.
 
 from pathlib import Path
 
-LINE = (
-    "Out for New Year's Day with 365 good intentions and one functioning "
-    "auto-reply, because my couch has filed a restraining order against my laptop."
-)
+LINE = "Out for New Year's Day, back January 2 with 365 good intentions and one functioning auto-reply — my couch has filed a restraining order against my laptop."
 
 
 def main() -> None:
