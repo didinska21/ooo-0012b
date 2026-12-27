@@ -6,3 +6,13 @@
 
 A one-sentence out-of-office reply for New Year's Day, written by `main.py`
 to `/output/entry.txt`.
+
+## Run
+
+```sh
+python3 main.py
+```
+
+The entry is a single sentence (145 characters): 365 good intentions, one
+functioning auto-reply, and a couch that has filed a restraining order
+against the laptop.
